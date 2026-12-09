@@ -28,6 +28,22 @@ Your prompt goes only to the app you picked. The workflow keeps no copy and send
 
 **Note for ChatGPT:** in the current ChatGPT Mac app, new chats from the main box can run as an agent with access to your Mac, depending on the access setting shown under the message box. Check that setting if you only want plain chat.
 
+## FAQ
+
+**How do I ask ChatGPT or Claude from Alfred without an API key?**
+Install this workflow, sign in to the ChatGPT or Claude Mac app, then type `chat …` or `claude …` in Alfred. It opens a new chat in that app and sends your prompt with your normal plan, so there's no API key and no per-token cost.
+
+**Can I edit the prompt or attach a file before sending?**
+Yes: press ⌘↩ instead of ↩. The new chat opens with your prompt filled in but not sent.
+
+**What do I need?**
+Alfred with the Powerpack, and the ChatGPT and/or Claude Mac app, signed in.
+
+**Is this an official OpenAI or Anthropic workflow?**
+No. It's made by Bhron and isn't affiliated with either company.
+
+More Mac tools from Bhron: [bhron.org/productivity](https://bhron.org/productivity/) · [all Bhron projects on GitHub](https://github.com/Bhron-LLC).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Made by [Bhron](https://bhron.org/productivity/#tools). ChatGPT is a trademark of OpenAI and Claude is a trademark of Anthropic; this workflow isn't affiliated with either.
